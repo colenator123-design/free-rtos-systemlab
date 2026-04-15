@@ -1,0 +1,18 @@
+Maintenance-Aware RTOS Scheduler Study
+[supervisor] started
+[sensor] started
+[naive_proc] started
+[aware_proc] started
+[report] started
+[tick=501] maintenance=0 released=5 q_naive=1 q_aware=1 processed=(3/3) misses=(0/0) dropped=(0/0) aware_skipped=0
+[tick=1001] maintenance=0 released=10 q_naive=2 q_aware=2 processed=(7/7) misses=(0/0) dropped=(0/0) aware_skipped=0
+[tick=1501] maintenance=1 released=15 q_naive=4 q_aware=1 processed=(10/10) misses=(1/1) dropped=(0/0) aware_skipped=3
+[tick=2001] maintenance=0 released=20 q_naive=6 q_aware=2 processed=(13/13) misses=(4/4) dropped=(0/0) aware_skipped=4
+[tick=2501] maintenance=1 released=25 q_naive=6 q_aware=2 processed=(17/17) misses=(8/8) dropped=(1/0) aware_skipped=5
+[tick=3001] maintenance=0 released=30 q_naive=6 q_aware=2 processed=(19/19) misses=(10/10) dropped=(4/0) aware_skipped=8
+[tick=3501] maintenance=0 released=30 q_naive=2 q_aware=0 processed=(23/22) misses=(14/13) dropped=(4/0) aware_skipped=8
+
+=== Maintenance-Aware RTOS Scheduling Summary ===
+released_jobs=30 maintenance_windows=3 deadline_ticks=260
+policy=naive enqueued=26 processed=25 skipped=0 dropped=4 misses=16 avg_latency_ticks=578.00 max_latency_ticks=1070 max_queue_depth=6
+policy=aware enqueued=22 processed=22 skipped=8 dropped=0 misses=13 avg_latency_ticks=322.36 max_latency_ticks=651 max_queue_depth=3

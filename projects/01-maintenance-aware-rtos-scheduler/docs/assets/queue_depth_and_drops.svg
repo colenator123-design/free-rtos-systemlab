@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+  <rect width="720" height="420" fill="#fbfbfd"/>
+  <text x="40" y="40" font-size="24" font-family="Helvetica, Arial, sans-serif" fill="#111827">Queue Pressure and Drops</text>
+  <text x="40" y="68" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#4b5563">Maintenance-aware scheduling cuts backlog and prevents queue overflow</text>
+
+  <text x="170" y="105" font-size="16" font-family="Helvetica, Arial, sans-serif" fill="#111827">Max Queue Depth</text>
+  <line x1="70" y1="290" x2="320" y2="290" stroke="#9ca3af" stroke-width="2"/>
+  <rect x="120" y="110" width="60" height="180" fill="#f97316" rx="6"/>
+  <rect x="220" y="200" width="60" height="90" fill="#14b8a6" rx="6"/>
+  <text x="150" y="102" text-anchor="middle" font-size="18" font-family="Helvetica, Arial, sans-serif" fill="#111827">6</text>
+  <text x="250" y="192" text-anchor="middle" font-size="18" font-family="Helvetica, Arial, sans-serif" fill="#111827">3</text>
+  <text x="150" y="312" text-anchor="middle" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#111827">naive</text>
+  <text x="250" y="312" text-anchor="middle" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#111827">aware</text>
+
+  <text x="515" y="105" font-size="16" font-family="Helvetica, Arial, sans-serif" fill="#111827">Dropped Jobs</text>
+  <line x1="400" y1="290" x2="650" y2="290" stroke="#9ca3af" stroke-width="2"/>
+  <rect x="450" y="170" width="60" height="120" fill="#dc2626" rx="6"/>
+  <rect x="550" y="290" width="60" height="0" fill="#16a34a" rx="6"/>
+  <text x="480" y="162" text-anchor="middle" font-size="18" font-family="Helvetica, Arial, sans-serif" fill="#111827">4</text>
+  <text x="580" y="282" text-anchor="middle" font-size="18" font-family="Helvetica, Arial, sans-serif" fill="#111827">0</text>
+  <text x="480" y="312" text-anchor="middle" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#111827">naive</text>
+  <text x="580" y="312" text-anchor="middle" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#111827">aware</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360">
+  <rect width="720" height="360" fill="#fbfbfd"/>
+  <text x="40" y="40" font-size="24" font-family="Helvetica, Arial, sans-serif" fill="#111827">Average Latency Comparison</text>
+  <text x="40" y="68" font-size="14" font-family="Helvetica, Arial, sans-serif" fill="#4b5563">Lower is better under maintenance pressure</text>
+  <line x1="80" y1="300" x2="660" y2="300" stroke="#9ca3af" stroke-width="2"/>
+  <rect x="160" y="60" width="140" height="240" fill="#ef4444" rx="8"/>
+  <rect x="420" y="166" width="140" height="134" fill="#10b981" rx="8"/>
+  <text x="230" y="320" text-anchor="middle" font-size="16" font-family="Helvetica, Arial, sans-serif" fill="#111827">naive</text>
+  <text x="490" y="320" text-anchor="middle" font-size="16" font-family="Helvetica, Arial, sans-serif" fill="#111827">aware</text>
+  <text x="230" y="52" text-anchor="middle" font-size="18" font-family="Helvetica, Arial, sans-serif" fill="#111827">578.00</text>
+  <text x="490" y="158" text-anchor="middle" font-size="18" font-family="Helvetica, Arial, sans-serif" fill="#111827">322.36</text>
+</svg>

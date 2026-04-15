@@ -1,0 +1,8 @@
+tick,maintenance,released,q_naive,q_aware,processed_naive,processed_aware,misses_naive,misses_aware,dropped_naive,dropped_aware,aware_skipped
+501,0,5,1,1,3,3,0,0,0,0,0
+1001,0,10,2,2,7,7,0,0,0,0,0
+1501,1,15,4,1,10,10,1,1,0,0,3
+2001,0,20,6,2,13,13,4,4,0,0,4
+2501,1,25,6,2,17,17,8,8,1,0,5
+3001,0,30,6,2,19,19,10,10,4,0,8
+3501,0,30,2,0,23,22,14,13,4,0,8
